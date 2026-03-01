@@ -1,0 +1,42 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewreport" content="width=device=width,initial-scale=1.0"
+    <title>Document</title>
+    <link rel=""stylesheet" href="day1.css">
+</head>
+<body>
+    <form action ="">
+        username:<input type="text" name="" id=""><br>
+        <input type="submit" value="check" onclick="Check()">
+    </form>
+    <script>src="day1.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkbox Example</title>
+</head>
+<body>
+
+<form onsubmit="Check(); return false;">
+    Username:
+    <input type="text" id="username"><br><br>
+
+    <input type="checkbox" id="alertBox"> Alert<br>
+    <input type="checkbox" id="consoleBox"> Console<br>
+    <input type="checkbox" id="documentBox"> Document<br><br>
+
+    <input type="submit" value="Check">
+</form>
+
+<p id="output"></p>
+
+<script src="day1.js"></script>
+</body>
+</html>
